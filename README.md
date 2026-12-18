@@ -22,5 +22,5 @@ A sleepy person who loves sleeping. I'm introverted, but I might act as an extro
 
 [Midterm Labtask 3](https://github.com/Cuzyroxie/java_projects/blob/main/Midterm%20Tasks/Gomez_Maxene_Yvone_Santiago_Midterm_Labtask3.pdf)
 
-[Midterm Labtask 4]
+[Midterm Labtask 4](https://github.com/Cuzyroxie/java_projects/blob/main/Midterm%20Tasks/Gomez_Maxene_Yvone_Santiago_Midterm_Labtask4.pdf)
 
