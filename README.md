@@ -11,9 +11,9 @@ A sleepy person who loves sleeping. I'm introverted, but I might act as an extro
 - Manga/Manhwa/Manhua
 
 ## What I dislike:
-- Horror jumpscares 
+- Jmpscares 
 - Chocolate 🍫
-- Moneyless
+- Penniless
 
 ### Midterm Projects:
 [Midterm Labtask 1](https://github.com/Cuzyroxie/java_projects/blob/main/Midterm%20Tasks/Gomez_Maxene_Yvone_Santiago_Midterm_Labtask1.pdf)
